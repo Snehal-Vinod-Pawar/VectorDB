@@ -1,4 +1,5 @@
 # Compiled binaries
+db.exe
 *.exe
 *.o
 *.out
